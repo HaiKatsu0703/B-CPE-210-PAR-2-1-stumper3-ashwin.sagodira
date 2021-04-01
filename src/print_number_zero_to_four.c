@@ -21,12 +21,6 @@ char **print_number_zero(void)
     print_zero[3] = "0   0";
     print_zero[4] = " 000 ";
 
-    /*for (int i = 0; print_zero[0][i] != '\0'; i++)
-        if (print_zero[0][i] == '0') {
-            printf("hello\n");
-            print_zero[0][i] = 'k';
-        }
-    */
     return print_zero;
 }
 
@@ -50,7 +44,7 @@ char **print_number_two(void)
     print_two[0] = " 000 ";
     print_two[1] = "0   0";
     print_two[2] = "   0 ";
-    print_two[3] = "  0  ";
+    print_two[3] = " 0   ";
     print_two[4] = "00000";
 
     return print_two;
