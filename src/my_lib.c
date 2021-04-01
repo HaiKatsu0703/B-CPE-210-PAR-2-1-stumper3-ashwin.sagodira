@@ -7,6 +7,22 @@
 
 #include "my.h"
 #include <unistd.h>
+#include <stdlib.h>
+
+char *my_strcat(char *dest, char *src)
+{
+    char *str = malloc(sizeof(char) * my_strlen(dest) + my_strlen(src) + 1);
+    int i = 0;
+
+    for (; dest[i] != '\0' ;i++)
+        str[i] = dest[i];
+
+    for (int t = 0; src[t] != '\0' ; t++, i++)
+        str[i] = src[t];
+    str[i] = '\0';
+
+    return str;
+}
 
 void my_putchar(char c)
 {

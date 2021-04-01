@@ -6,6 +6,9 @@
 ##
 
 SRC     =	src/my_lib.c	\
+		src/print_number_zero_to_four.c \
+		src/print_number_four_to_nine.c	\
+		src/error_handling.c
 
 SRC_2	=	unit_tests/test_lib.c \
 		src/my_lib.c

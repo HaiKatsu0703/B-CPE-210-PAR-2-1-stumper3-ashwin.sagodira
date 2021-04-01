@@ -13,5 +13,6 @@ void my_putchar(char c);
 void my_putstr(char *str);
 int my_strlen(char *str);
 void my_putnbr(int nb);
+char *my_strcat(char *dest, char *src);
 
 #endif
