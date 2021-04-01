@@ -8,6 +8,7 @@
 SRC     =	src/my_lib.c	\
 
 SRC_2	=	unit_tests/test_lib.c \
+		src/my_lib.c
 
 OBJ	=	$(SRC:.c=.o)
 

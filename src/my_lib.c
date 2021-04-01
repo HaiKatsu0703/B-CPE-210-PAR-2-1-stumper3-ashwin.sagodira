@@ -27,7 +27,7 @@ int my_strlen(char *str)
     return i;
 }
 
-int my_putnbr(int nb)
+void my_putnbr(int nb)
 {
     int i = 0;
 
@@ -39,6 +39,4 @@ int my_putnbr(int nb)
         my_putnbr(nb / 10);
     i = nb % 10 + 48;
     write(1, &i, 1);
-
-    return 0;
 }

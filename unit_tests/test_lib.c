@@ -30,7 +30,7 @@ Test(my_putchar, display_char, .init = redirect_all_std)
 Test(my_putnbr, display_int, .init = redirect_all_std)
 {
     my_putnbr(42);
-    cr_assert_eq(my_putnbr(42), 42);
+    cr_assert_stdout_eq_str("42");
 }
 
 Test(my_strlen, display_int, .init = redirect_all_std)
